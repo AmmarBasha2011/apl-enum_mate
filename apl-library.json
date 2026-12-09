@@ -1,20 +1,20 @@
 {
-  "name": "enum_mate",
-  "package": "enum_mate",
-  "version": "1.0.0",
-  "title": "مكتبة enum_mate — مكتبة enum_mate للغة APL للغة APL",
-  "description": "مكتبة enum_mate للغة APL. كلمات عربية للغة APL تلف حزمة enum_mate.",
-  "entry": "enum_mate_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "enum_mate"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "enum_mate"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-enum_mate"
+ "name": "enum_mate",
+ "package": "enum_mate",
+ "version": "1.0.0",
+ "title": "مكتبة enum_mate للغة APL",
+ "description": "مكتبة enum_mate للغة APL. كلمات عربية للغة APL تلف حزمة enum_mate.",
+ "entry": "enum_mate_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "enum_mate"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "enum_mate"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-enum_mate"
 }
