@@ -3,7 +3,7 @@
  "package": "enum_mate",
  "version": "1.0.0",
  "title": "مكتبة enum_mate للغة APL",
- "description": "مكتبة enum_mate للغة APL. كلمات عربية للغة APL تلف حزمة enum_mate.",
+ "description": "تحسين التعامل مع التعدادات في بايثون بأسماء عربية: التحقق الصريح وتشغيل الاختبارات.",
  "entry": "enum_mate_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
